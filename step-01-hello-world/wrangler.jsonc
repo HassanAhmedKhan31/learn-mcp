@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers configuration for step-01-hello-world.
+  // Learn more: https://developers.cloudflare.com/workers/wrangler/configuration/
+
+  "name": "learn-mcp-step-01",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-09-25",
+  "compatibility_flags": ["nodejs_compat"]
+  // Node.js compatibility is required by @cloudflare/vitest-pool-workers for tests.
+}
