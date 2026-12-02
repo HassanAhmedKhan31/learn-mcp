@@ -1,0 +1,4 @@
+# Example .dev.vars — copy to .dev.vars and fill in your values.
+# Never commit .dev.vars (it's in .gitignore).
+
+# No secrets needed for step 01.
