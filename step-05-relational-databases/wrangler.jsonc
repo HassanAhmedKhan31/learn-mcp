@@ -1,0 +1,16 @@
+{
+  "name": "learn-mcp-step-05",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-07-28",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-05.hassanahmedkhan95.workers.dev"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-step-04-auth",
+      "database_id": "6c7d108d-85b2-455a-9238-2ee84503cadf"
+    }
+  ]
+}
