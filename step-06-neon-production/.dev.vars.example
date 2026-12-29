@@ -1,4 +1,7 @@
-BETTER_AUTH_SECRET=21bcead9bc2b6ec2488c71dfcccffdec146791cc4d2687eceb015b8c39fb1a37
-BETTER_AUTH_URL=https://learn-mcp-step-04.hassanahmedkhan95.workers.dev
-DATABASE_URL=postgresql://mcp_connector:npg_vY1DapWI5LVJ@ep-weathered-truth-bnq1fik5.c-10.us-east-2.aws.neon.tech/neondb?sslmode=require
-ADMIN_DATABASE_URL=postgresql://neondb_owner:npg_vY1DapWI5LVJ@ep-weathered-truth-bnq1fik5.c-10.us-east-2.aws.neon.tech/neondb?sslmode=require
+(
+  echo BETTER_AUTH_SECRET=replace-with-32-byte-random-hex
+  echo BETTER_AUTH_URL=https://learn-mcp-step-07.hassanahmedkhan95.workers.dev
+  echo DATABASE_URL=postgresql://mcp_connector:PASSWORD@HOST/neondb?sslmode=require
+  echo ADMIN_DATABASE_URL=postgresql://neondb_owner:PASSWORD@HOST/neondb?sslmode=require
+ 
+)
